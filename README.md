@@ -417,3 +417,15 @@ July 2019
   - Please `import torch` first. If this has been done, it is due to the incompatible C++ ABI. You may need to check the PyTorch used during compilation and execution are the same, or you need to check how your PyTorch is compiled, or the version of your GCC, etc.
 - Results of TensorFlow and OP would be different in decoding. This problem is caused by the accumulated log probability, and we do not avoid this problem.
 - If encounter some problem in the custom environment, try to use the gcc/g++ 4.8 to build the project of TensorFlow op, especially for TensorFlow 1.14.
+
+---
+
+## 保存说明（tanbopiao 保存线收编）
+
+> 本仓库为 tanbopiao 保存线收编仓（2026-12-01 落位），用于架构研究与深读，文章发布于 huodouai.com 生态社区（agentcontent 频道）；不用于对外服务分发。
+
+- 上游：NVIDIA/FasterTransformer（未归档，实质停更，末次提交 2023-10；NVIDIA 已转向 TensorRT-LLM）
+- 许可：Apache-2.0（归外，可按许可对外服务）
+- 保存定位：Transformer 推理加速的标杆实现保存样本：GEMM 优化、FP16/INT8 量化、多卡并行的完整 CUDA 工程栈
+- 保存价值：大模型推理优化从算子到并行的原始工程参照；TensorRT-LLM 的前身演化基准
+- 利用方案：深读（推理加速管线与内核优化）；与已收 caffe/mxnet 组成框架演化参照；考题待提炼
